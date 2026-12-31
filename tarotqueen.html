@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027 Personal Year Prediction</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 25px 15px;
+  background: #f7f3ee;
+  color: #292332;
+  font-family: Georgia, serif;
+}
+
+.container {
+  max-width: 650px;
+  margin: auto;
+  text-align: center;
+}
+
+.name {
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.phone {
+  display: inline-block;
+  color: #79558d;
+  text-decoration: none;
+  font: 15px Arial, sans-serif;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: 32px;
+  line-height: 1.2;
+  margin: 10px 0;
+}
+
+.subtitle {
+  color: #777;
+  font: 14px Arial, sans-serif;
+}
+
+.choose {
+  margin: 35px 0 15px;
+  font: bold 13px Arial, sans-serif;
+  letter-spacing: 2px;
+}
+
+.numbers {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  max-width: 390px;
+  margin: auto;
+}
+
+.number {
+  height: 57px;
+  border: 1px solid #e5dce9;
+  border-radius: 12px;
+  background: white;
+  color: #292332;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.number.active {
+  background: #684d7c;
+  color: white;
+}
+
+.result {
+  display: none;
+  text-align: left;
+  background: white;
+  padding: 25px 20px;
+  margin-top: 28px;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px #00000008;
+}
+
+.result.show {
+  display: block;
+}
+
+.result h2 {
+  font-size: 23px;
+  line-height: 1.3;
+  margin: 10px 0 16px;
+}
+
+.result p {
+  font: 15px/1.85 Arial, sans-serif;
+  color: #514957;
+}
+
+.result-number {
+  color: #79558d;
+  font: bold 12px Arial, sans-serif;
+  letter-spacing: 2px;
+}
+
+footer {
+  margin-top: 35px;
+  color: #999;
+  font: 11px Arial, sans-serif;
+}
+
+@media(max-width: 380px) {
+  h1 { font-size: 27px; }
+  .numbers { gap: 8px; }
+  .number { height: 52px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="name">Chandrika Kumar</div>
+
+  <a class="phone" href="tel:+919152657796">
+    +91 91526 57796
+  </a>
+
+  <h1>2027 Personal Year Prediction</h1>
+
+  <p class="subtitle">
+    Discover your personal year prediction for 2027.
+  </p>
+
+  <div class="choose">CHOOSE YOUR NUMBER</div>
+
+  <div class="numbers">
+    <button class="number" onclick="showPrediction(1,this)">1</button>
+    <button class="number" onclick="showPrediction(2,this)">2</button>
+    <button class="number" onclick="showPrediction(3,this)">3</button>
+    <button class="number" onclick="showPrediction(4,this)">4</button>
+    <button class="number" onclick="showPrediction(5,this)">5</button>
+    <button class="number" onclick="showPrediction(6,this)">6</button>
+    <button class="number" onclick="showPrediction(7,this)">7</button>
+    <button class="number" onclick="showPrediction(8,this)">8</button>
+    <button class="number" onclick="showPrediction(9,this)">9</button>
+  </div>
+
+  <section class="result" id="result">
+    <div class="result-number" id="resultNumber"></div>
+    <h2 id="resultTitle"></h2>
+    <p id="resultText"></p>
+  </section>
+
+  <footer>PERSONAL YEAR PREDICTION · 2027</footer>
+
+</div>
+
+<script>
+
+const predictions = {
+1: {
+title: "Independent Beginnings & Intuitive Alignment",
+text: `In 2027, you stand at the threshold of a brand-new nine-year cycle, brimming with fresh momentum, courage, and self-discovery. Because 2027 carries the collective vibration of a Master Number 11/2 Universal Year, your traditional Year 1 drive for independence is uniquely paired with a call for spiritual alignment and strategic partnership. This is your cosmic green light to reinvent yourself, launch long-awaited projects, and plant seeds that will flourish over the next decade. Rather than rushing ahead through sheer willpower alone, pay close attention to your intuition, sudden flashes of inspiration, and meaningful synchronicities. You are being asked to lead with authenticity and confidence while remaining open to collaborative support from those who share your vision. Step out of your comfort zone, take calculated leaps of faith, and shed outdated identities that keep you playing small. When you pair decisive action with heightened emotional awareness, the universe responds swiftly. Trust your instincts, clarify your deepest desires, and boldly claim the new path unfolding before you.`
+},
+
+2: {
+title: "Deepening Partnerships & Emotional Mastery",
+text: `For you, 2027 brings a powerful amplification of energy as your Personal Year 2 aligns directly with the 11/2 Universal Year. This is a year centered on patience, cooperation, sensitivity, and profound relationship growth. After the fast-paced initiation of your previous year, the tempo now slows down, inviting you to nurture the seeds you recently planted rather than forcing immediate results. Your heightened intuition and emotional awareness act as a compass, helping you discern which connections are truly aligned with your soul and where healthier boundaries are needed. Romantic relationships, close friendships, and business alliances take center stage, offering opportunities for deep healing, honest communication, and mutual support. Avoid overthinking, people-pleasing, or taking things too personally when emotions run high. Instead, practice diplomacy, active listening, and emotional self-care. By embracing stillness and trusting divine timing, you will cultivate lasting harmony, strengthen your inner wisdom, and build supportive partnerships that elevate your life.`
+},
+
+3: {
+title: "Joyful Self-Expression & Creative Expansion",
+text: `2027 invites you to step into the spotlight, share your voice, and reconnect with your authentic joy. As a Personal Year 3 unfolding within an intuitive 11/2 Universal Year, your natural charisma, creativity, and communication skills receive an inspiring spiritual boost. This is a vibrant period for artistic pursuits, writing, speaking, socializing, and expressing your emotional truth without fear of judgment. Opportunities to collaborate with like-minded people and expand your social circle will arise naturally when you lead with optimism and warmth. However, the uplifting energy of a 3 year can easily become scattered if you spread yourself too thin or use busyness to avoid deeper feelings. Stay grounded by channeling your imagination into meaningful creative outlets and speaking from the heart rather than engaging in surface-level distractions. Allow yourself to play, laugh, and celebrate life’s beauty. When you honor your creative gifts and share your unique message, you uplift and inspire everyone around you.`
+},
+
+4: {
+title: "Grounded Structure & Practical Foundations",
+text: `In 2027, your primary focus shifts toward building solid, lasting foundations through discipline, organization, and steady effort. While the collective 11/2 Universal Year brings heightened sensitivity and big-picture inspiration, your Personal Year 4 grounds those visions into tangible reality. This is a year for rolling up your sleeves, creating healthy daily routines, managing finances wisely, and tending to practical responsibilities at home and work. Progress may feel slow and methodical at times, testing your patience, yet every consistent step you take now strengthens your long-term security. Pay close attention to your physical health and well-being, ensuring that hard work is balanced with adequate rest so you do not burn out. Avoid shortcuts or rigid thinking; instead, pair practical planning with intuitive flexibility when unexpected adjustments arise. By staying committed, organized, and persistent, you will transform abstract dreams into reliable structures that support your future success for years to come.`
+},
+
+5: {
+title: "Dynamic Change & Soulful Freedom",
+text: `Prepare for a year of movement, liberation, and exciting new horizons in 2027. Your Personal Year 5 infuses your life with curiosity, versatility, and a strong desire to break free from stagnation or restrictive routines. Combined with the awakening energy of the 11/2 Universal Year, these shifts are not random disruptions—they are soulful nudges guiding you toward greater authenticity and personal freedom. Expect unexpected opportunities involving travel, career pivots, new social connections, and fresh perspectives that expand your worldview. Adaptability is your greatest superpower this year; the more gracefully you release control and embrace change, the smoother your transitions will be. Just be mindful of restlessness, impulsiveness, or overindulgence when life speeds up. Ground your adventurous spirit by checking in with your inner compass before making major leaps. Say yes to experiences that make you feel alive, welcome progressive ideas, and trust that every detour is leading you toward an expanded version of yourself.`
+},
+
+6: {
+title: "Heart-Centered Responsibility & Domestic Harmony",
+text: `2027 places love, family, home, and meaningful service at the very heart of your journey. Your Personal Year 6 blends seamlessly with the compassionate, relationship-focused energy of the 11/2 Universal Year, creating a deeply nurturing environment for healing and commitment. Matters involving marriage, family dynamics, home beautification, and community responsibility will call for your attention and care. You may find yourself stepping into a supportive or mentoring role for loved ones, offering wisdom, comfort, and stability. While your generous heart naturally wants to fix everything for everyone, your key lesson this year is practicing healthy boundaries and avoiding perfectionism or self-sacrifice. True harmony requires giving to yourself with the same devotion you offer others. Focus on creating a peaceful sanctuary at home, resolving lingering family tensions with grace, and aligning your commitments with your core values. When you balance duty with self-love, deep fulfillment and lasting connection naturally follow.`
+},
+
+7: {
+title: "Inner Wisdom & Spiritual Awakening",
+text: `For you, 2027 is a sacred sanctuary for introspection, spiritual growth, and deep inner discovery. Your Personal Year 7 resonates powerfully with the mystical, intuitive frequency of the Master Number 11/2 Universal Year, amplifying your psychic sensitivity, dreams, and quest for truth. Rather than chasing external validation or aggressive career expansion, you are called to turn inward, slow down, and listen to the quiet voice of your soul. This is an ideal cycle for study, research, meditation, journaling, therapy, or spending restorative time in solitude and nature. Old emotional patterns or unanswered questions may surface so you can gain clarity, heal at a deeper level, and strengthen your trust in your own intuition. Resist the urge to isolate completely or overanalyze every detail; share your insights with trusted, spiritually aligned companions. By honoring your need for rest and reflection, you will emerge with profound wisdom and renewed purpose.`
+},
+
+8: {
+title: "Empowered Abundance & Karmic Harvest",
+text: `2027 brings a pivotal period of personal empowerment, leadership, and tangible manifestation. In a Personal Year 8, the universe acts as a mirror, returning the rewards of the effort, integrity, and intentions you have invested throughout your cycle. Flowing within the intuitive and cooperative 11/2 Universal Year, your path to financial abundance and career advancement thrives best when you lead with emotional intelligence, fairness, and win-win collaboration. Opportunities for promotions, business expansion, financial planning, and stepping into greater authority are strongly supported. At the same time, this number asks you to own your choices completely and master the balance between material success and spiritual values. Avoid power struggles, ego-driven decisions, or fear-based scarcity thinking. When you pair disciplined, strategic action with high-vibration generosity and ethical leadership, you unlock lasting prosperity and step confidently into your personal power.`
+},
+
+9: {
+title: "Compassionate Closure & Soulful Release",
+text: `In 2027, you reach the culmination of your nine-year journey—a powerful season of completion, forgiveness, and transformation. Your Personal Year 9 works hand-in-hand with the emotionally illuminating 11/2 Universal Year to help you release outdated beliefs, unfulfilling commitments, and relationships that have served their purpose. Think of this year as clearing out your energetic closet to make space for the brand-new beginning awaiting you in 2028. You may experience poignant endings, heightened compassion, or a strong urge to tie up loose ends across your career, finances, and personal life. Rather than clinging to the familiar out of fear, practice grace, gratitude, and non-attachment as chapters naturally close. Focus on humanitarian service, creative fulfillment, and forgiving both yourself and others so you carry zero emotional baggage forward. By surrendering what is complete, you honor your growth and prepare your soul for a radiant rebirth.`
+}
+};
+
+function showPrediction(number, button) {
+  const data = predictions[number];
+
+  document.querySelectorAll(".number").forEach(btn => {
+    btn.classList.remove("active");
+  });
+
+  button.classList.add("active");
+
+  document.getElementById("resultNumber").textContent =
+    "PERSONAL YEAR " + number;
+
+  document.getElementById("resultTitle").textContent =
+    data.title;
+
+  document.getElementById("resultText").textContent =
+    data.text;
+
+  const result = document.getElementById("result");
+  result.classList.add("show");
+
+  result.scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+}
+
+</script>
+</body>
+</html>
